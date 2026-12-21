@@ -1,3 +1,2 @@
 # Danh sách key bị khóa - mỗi dòng là một mã.
 # KHÔNG ghi tên khách hoặc số tài khoản vào file này (file công khai).
-20270120-C278-1E8B-C1A9-C3EA
